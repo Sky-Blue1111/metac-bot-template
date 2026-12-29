@@ -1,0 +1,111 @@
+name: Practice (the bot's own questions about public statistics)
+
+# Twice a day the bot forecasts questions it makes itself from official statistics (temperatures, interest
+# rates, earthquakes ...). Their answers are published a day or three later, so its accuracy can be measured
+# without any tournament. This job has no Metaculus token: it reads nothing there and sends nothing there. The
+# questions and the forecasts are kept on the branch `practice-results`.
+#
+# What starts it: the end of a live run. An outside scheduler starts those at every half hour, on time; GitHub's
+# own `schedule` fired about 3 of 72 times a day in this repository. Two of the day's 48 count: the one of
+# 08:00-08:29 UTC, just after Google's daily free allowance starts, and the one of 05:30-05:59 UTC, which takes
+# what is left of it. For all others both jobs are skipped at once.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Forecast (FutureEval Fall 2026 + MiniBench + Market Pulse)"] # the `name` in forecast.yaml, word for word
+    types: [completed]
+
+permissions:
+  contents: write # only to add the results to the branch `practice-results`
+
+jobs:
+  when: # is it time, and do the tournaments leave Google's free runs to it today (lab/when.py)?
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.event == 'workflow_dispatch' &&
+      (contains(github.event.workflow_run.created_at, 'T08:0') ||
+      contains(github.event.workflow_run.created_at, 'T08:1') ||
+      contains(github.event.workflow_run.created_at, 'T08:2') ||
+      contains(github.event.workflow_run.created_at, 'T05:3') ||
+      contains(github.event.workflow_run.created_at, 'T05:4') ||
+      contains(github.event.workflow_run.created_at, 'T05:5')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.when.outputs.go }}
+    steps:
+      - name: Check out the bot
+        uses: actions/checkout@v4
+        with:
+          repository: Sky-Blue1111/forecast-bot-core
+          ref: practice
+          token: ${{ secrets.CORE_REPO_TOKEN }}
+          persist-credentials: false
+
+      - name: Is there room today?
+        id: when
+        run: python3 -m lab.when | tee -a "$GITHUB_OUTPUT"
+
+  practice:
+    needs: when
+    if: needs.when.outputs.go == 'true'
+    # Never at the same time as a live run. Of the job, not of the workflow, and under another name when there is
+    # nothing to do: a skipped one must not push a waiting live run out of the queue
+    concurrency:
+      group: ${{ needs.when.outputs.go == 'true' && 'forecast' || format('practice-idle-{0}', github.run_id) }}
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - name: Check out this runner repository (for the results branch)
+        uses: actions/checkout@v4
+
+      - name: Check out the bot
+        uses: actions/checkout@v4
+        with:
+          repository: Sky-Blue1111/forecast-bot-core
+          ref: practice
+          token: ${{ secrets.CORE_REPO_TOKEN }}
+          path: core
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: core/requirements.txt
+
+      - name: Install pinned dependencies
+        run: python -m pip install --quiet -r core/requirements.txt
+
+      # A failure here is nobody's emergency: the job stays green, the log that is kept tells
+      - name: Practice
+        continue-on-error: true
+        timeout-minutes: 45
+        working-directory: core
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m lab --out ../practice_out
+
+      # One folder a run: runs/<UTC time>/bank.json and log.txt (the same lines as this job's log)
+      - name: Keep the questions and the forecasts
+        if: always()
+        run: |
+          set -euo pipefail
+          if [ ! -s practice_out/bank.json ]; then echo "nothing to keep"; exit 0; fi
+          git config user.name "futureeval-bot[actions]"
+          git config user.email "actions@users.noreply.github.com"
+          stamp=$(date -u +%Y-%m-%dT%H%MZ)
+          if git fetch -q --depth=1 origin practice-results; then
+            git worktree add -q --detach results FETCH_HEAD
+          else
+            git worktree add -q --detach results
+            git -C results checkout -q --orphan practice-results
+            git -C results rm -rfq .
+          fi
+          mkdir -p "results/runs/$stamp"
+          cp practice_out/bank.json practice_out/log.txt "results/runs/$stamp/"
+          git -C results add runs
+          git -C results commit -q -m "practice $stamp"
+          git -C results push -q origin HEAD:refs/heads/practice-results
+          echo "kept runs/$stamp"
