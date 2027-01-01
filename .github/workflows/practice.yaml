@@ -12,7 +12,9 @@ name: Practice (the bot's own questions about public statistics)
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["Forecast (FutureEval Fall 2026 + MiniBench + Market Pulse)"] # the `name` in forecast.yaml, word for word
+    # Names here are patterns: the "+" in "Forecast (FutureEval Fall 2026 + MiniBench + Market Pulse)" is no plus sign
+    # in one, and the name, given word for word, started nothing (2027-01-01). No other workflow's name begins so.
+    workflows: ['Forecast*']
     types: [completed]
 
 permissions:
