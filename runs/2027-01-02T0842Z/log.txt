@@ -1,0 +1,274 @@
+2027-01-02 08:10:02,138 INFO bot.lab event=lab_bank as_of=2027-01-02 seed=16 questions=49 without=3
+2027-01-02 08:10:02,138 INFO bot.lab event=lab_known last=2026-12-30 series=sofr,effr,tga,debt,river-09380000
+2027-01-02 08:10:02,139 INFO bot.lab event=lab_known last=2026-12-31 series=max-ORD,min-ORD,rain-ORD,max-SEA,min-SEA,rain-SEA,max-JFK,min-JFK,rain-JFK,max-DEN,min-DEN,rain-DEN
+2027-01-02 08:10:02,139 INFO bot.lab event=lab_known last=2026-12-31 series=max-DFW,min-DFW,rain-DFW,max-MIA,min-MIA,rain-MIA,max-PHX,min-PHX,rain-PHX,max-MSP,min-MSP,rain-MSP
+2027-01-02 08:10:02,140 INFO bot.lab event=lab_known last=2026-12-31 series=max-LAX,min-LAX,rain-LAX,max-BOS,min-BOS,rain-BOS,max-ATL,min-ATL,rain-ATL,max-SLC,min-SLC,rain-SLC
+2027-01-02 08:10:02,140 INFO bot.lab event=lab_known last=2026-12-31 series=quakes-4.5,quakes-max,river-01646500,river-07010000,river-14105700,river-03086000,register,register-president,exploited,cad-USD,cad-EUR,gold-pln
+2027-01-02 08:10:02,141 INFO bot.lab event=lab_known last=2026-12-31 series=wiki-Earth,wiki-Python_(programming_language),wiki-Bitcoin,wiki-Taylor_Swift,wiki-World_War_II,wiki-ChatGPT,wiki-Leonardo_da_Vinci,wiki-United_States,wiki-Periodic_table,wiki-Inception,wiki-Lionel_Messi,wiki-Photosynthesis
+2027-01-02 08:10:02,141 INFO bot.lab event=lab_known last=2026-12-31 series=britain-wind,britain-gas
+2027-01-02 08:10:02,141 INFO bot.lab event=lab_known last=2027-01-01 series=sun-spots,sun-flux,water-battery,geomagnetic
+2027-01-02 08:10:02,145 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:02,146 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:02,147 INFO bot.forecaster event=start post=900001 tournament=33232 tier=free samples=2
+2027-01-02 08:10:06,146 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:06,147 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:06,147 INFO bot.forecaster event=start post=900002 tournament=33232 tier=free samples=2
+2027-01-02 08:10:06,152 INFO bot.forecaster event=research post=900001 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=1 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:10:08,437 INFO bot.forecaster event=research post=900002 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:10:10,147 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:10,148 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:10,149 INFO bot.forecaster event=start post=900003 tournament=33232 tier=free samples=2
+2027-01-02 08:10:11,961 INFO bot.forecaster event=research post=900003 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:10:14,148 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:14,149 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:10:14,149 INFO bot.forecaster event=start post=900004 tournament=33232 tier=free samples=2
+2027-01-02 08:10:16,869 INFO bot.forecaster event=research post=900004 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=1 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:16:25,854 INFO bot.forecaster event=agent post=900004 model=gemini-helium ok=1 kind=- detail=- seconds=368 steps=29 looked=7 ktokens=384 tools=search waited=0
+2027-01-02 08:16:25,855 INFO bot.forecaster event=sample post=900004 k=1 model=gemini-helium seconds=368 ok=1 kind=- chars=2354 retried=0
+2027-01-02 08:17:03,474 INFO bot.agents event=agent_draft provider=google when=at_work place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:03,676 INFO bot.agents event=agent_draft provider=google when=at_work place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:03,678 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:04,368 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=208 lines=11 kind=-
+2027-01-02 08:17:04,369 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:17:04,370 INFO bot.forecaster event=agent post=900001 model=gemini-helium ok=1 kind=- detail=- seconds=418 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:17:04,372 INFO bot.forecaster event=sample post=900001 k=1 model=gemini-helium seconds=418 ok=1 kind=- chars=324 retried=0
+2027-01-02 08:17:06,201 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:06,212 INFO bot.agents event=agent_draft provider=google when=at_work place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:06,602 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=37 lines=2 kind=-
+2027-01-02 08:17:06,603 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:17:06,604 INFO bot.forecaster event=agent post=900002 model=gemini-helium ok=1 kind=- detail=- seconds=418 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:17:06,605 INFO bot.forecaster event=sample post=900002 k=1 model=gemini-helium seconds=418 ok=1 kind=- chars=153 retried=0
+2027-01-02 08:17:07,128 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:07,267 INFO bot.agents event=agent_draft provider=google when=stopped place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:07,268 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:17:07,268 INFO bot.forecaster event=agent post=900001 model=gemini-4-hydrogen ok=0 kind=Timeout detail=NoDraft seconds=421 steps=0 looked=- ktokens=0 tools=search waited=0
+2027-01-02 08:17:07,269 INFO bot.forecaster event=sample post=900001 k=2 model=- seconds=2 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:17:07,281 INFO bot.lab event=lab_answer q=tga@2027-01-05 k=0 by=gemini-helium g=716.5:1:430 v=2503,1727;101x17,115,137x10,163,183x10,244,254x8,300,361x8,411,857x11,859,931x11,1057,1060x8,1138,1296x7,1444,1593x5,1633,1822x5,1984,2065x4,2259,2301x3,2398,2502x3,2575,2648x3,2751,2787x2,2812,2934x3,3057,3090x2,3185,3256x2,3348,3432x2,3550,3617x2,3792,3812,3874,4017x2,4196,4231,4329,4427,4473,4600,4621,4774,4783,4948,4958,5121,5143,5290,5333,5454,5525,5610,5713,5757,5890,5929,6012,6082,6121,6202,6232,6267,6307,6318,6333,6332,6326,6307,6276,6255,6193,6210,6227,6354,6409,6483,6565,6605,6651,6691,6704,6715,6707,6689,6670,6607,6606,6607,6670,6689,6707,6715,6704,6691,6651,6605,6565,6483,6409,6354,6227,6194,6161,6169x2,6167,6157,6150,6127,6109,6090,6048,6028,5985,5945,5918,5846,5821,5757,5708,5665,5588,5565,5463,5440,5354,5312,5242,5184,5125,5058,5007,4935,4886,4816,4764,4722,4680,4651,4605,4578,4493,4487,4350x2,4219,4180,4104,3993x2,3807,3793,3728,3588x2,3473,3381x2,3254,3178x2,3101,3025x2,2979,2812x3,2596,2495x3,2256,2146x3,2137,1816x5,1599,1381x6,1327,1070x9,976,917x10,887,837x12,362x9,287,254x8,234,184x10,156,137x10,108,101x17,79,78x14,72,63x16 draft=1
+2027-01-02 08:17:07,289 INFO bot.forecaster event=comment_posted post=900001 attempt=1
+2027-01-02 08:17:07,290 INFO bot.forecaster event=answered post=900001 tournament=33232
+2027-01-02 08:17:07,290 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:07,291 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:07,292 INFO bot.forecaster event=start post=900005 tournament=33232 tier=free samples=2
+2027-01-02 08:17:08,592 INFO bot.forecaster event=research post=900005 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:17:09,495 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:09,504 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:09,540 INFO bot.agents event=agent_draft provider=google when=stopped place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:09,541 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:17:09,541 INFO bot.forecaster event=agent post=900002 model=gemini-4-hydrogen ok=0 kind=Timeout detail=NoDraft seconds=421 steps=0 looked=- ktokens=0 tools=search waited=0
+2027-01-02 08:17:09,542 INFO bot.forecaster event=sample post=900002 k=2 model=- seconds=2 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:17:09,543 INFO bot.lab event=lab_answer q=min-DFW@2027-01-03? k=0 by=gemini-helium g=42 v=0.9700 draft=1
+2027-01-02 08:17:09,549 INFO bot.forecaster event=comment_posted post=900002 attempt=1
+2027-01-02 08:17:09,550 INFO bot.forecaster event=answered post=900002 tournament=33232
+2027-01-02 08:17:09,550 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:09,551 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:09,551 INFO bot.forecaster event=start post=900006 tournament=33232 tier=free samples=2
+2027-01-02 08:17:09,879 INFO bot.agents event=agent_draft provider=google when=at_work place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:09,905 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:12,779 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:12,780 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:17:12,780 INFO bot.forecaster event=agent post=900003 model=gemini-helium ok=0 kind=Timeout detail=NoDraft seconds=420 steps=0 looked=- ktokens=0 tools=search waited=0
+2027-01-02 08:17:12,781 INFO bot.forecaster event=sample post=900003 k=1 model=- seconds=420 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:17:13,237 INFO bot.agents event=agent_draft provider=google when=stopped place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:13,281 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:13,281 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:17:13,282 INFO bot.forecaster event=agent post=900003 model=gemini-4-hydrogen ok=0 kind=Timeout detail=NoDraft seconds=421 steps=0 looked=- ktokens=0 tools=search waited=0
+2027-01-02 08:17:13,283 INFO bot.forecaster event=sample post=900003 k=2 model=- seconds=0 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:17:13,283 WARNING forecasting_tools.forecast_bots.forecast_bot [forecasting_tools.forecast_bots.forecast_bot] ids=[] types=[]
+2027-01-02 08:17:13,284 WARNING bot.forecaster event=failed post=900003 reason=Timeout
+2027-01-02 08:17:13,284 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:13,285 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:13,286 INFO bot.forecaster event=start post=900007 tournament=33232 tier=free samples=2
+2027-01-02 08:17:14,878 INFO bot.forecaster event=research post=900007 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:17:15,011 INFO bot.agents event=agent_draft provider=google when=at_work place=answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:17:15,574 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=37 lines=2 kind=-
+2027-01-02 08:17:15,575 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:17:15,576 INFO bot.forecaster event=agent post=900004 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=418 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:17:15,576 INFO bot.forecaster event=sample post=900004 k=2 model=gemini-4-hydrogen seconds=49 ok=1 kind=- chars=153 retried=0
+2027-01-02 08:17:15,577 INFO bot.lab event=lab_answer q=rain-MIA@2027-01-03? k=0 by=gemini-helium+gemini-4-hydrogen g=0.01 v=0.3150
+2027-01-02 08:17:15,577 INFO bot.lab event=lab_answer q=rain-MIA@2027-01-03? k=1 by=gemini-helium g=0.01 v=0.3800
+2027-01-02 08:17:15,578 INFO bot.lab event=lab_answer q=rain-MIA@2027-01-03? k=2 by=gemini-4-hydrogen g=0.01 v=0.2500 draft=1
+2027-01-02 08:17:15,586 INFO bot.forecaster event=comment_posted post=900004 attempt=1
+2027-01-02 08:17:15,586 INFO bot.forecaster event=answered post=900004 tournament=33232
+2027-01-02 08:17:15,587 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:15,587 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:17:15,588 INFO bot.forecaster event=start post=900008 tournament=33232 tier=free samples=2
+2027-01-02 08:17:16,580 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=43 started=0
+2027-01-02 08:17:17,550 INFO bot.forecaster event=research post=900008 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:17:19,150 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=40 started=0
+2027-01-02 08:17:19,214 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=40 started=0
+2027-01-02 08:17:21,784 INFO bot.forecaster event=research post=900006 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:17:23,422 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=36 started=0
+2027-01-02 08:17:23,438 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=36 started=0
+2027-01-02 08:18:00,777 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=59 started=0
+2027-01-02 08:18:00,781 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=59 started=0
+2027-01-02 08:18:00,947 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=59 started=0
+2027-01-02 08:18:01,027 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=58 started=0
+2027-01-02 08:18:01,179 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=58 started=0
+2027-01-02 08:19:33,919 INFO bot.forecaster event=agent post=900007 model=gemini-helium ok=1 kind=- detail=- seconds=139 steps=41 looked=15 ktokens=512 tools=search waited=0
+2027-01-02 08:19:33,921 INFO bot.forecaster event=sample post=900007 k=1 model=gemini-helium seconds=139 ok=1 kind=- chars=2499 retried=0
+2027-01-02 08:21:15,662 INFO bot.forecaster event=agent post=900005 model=gemini-helium ok=1 kind=- detail=- seconds=247 steps=16 looked=5 ktokens=143 tools=search waited=0
+2027-01-02 08:21:15,664 INFO bot.forecaster event=sample post=900005 k=1 model=gemini-helium seconds=247 ok=1 kind=- chars=2166 retried=0
+2027-01-02 08:23:38,267 INFO bot.forecaster event=agent post=900008 model=gemini-helium ok=1 kind=- detail=- seconds=380 steps=17 looked=5 ktokens=132 tools=search waited=99
+2027-01-02 08:23:38,268 INFO bot.forecaster event=sample post=900008 k=1 model=gemini-helium seconds=380 ok=1 kind=- chars=1748 retried=0
+2027-01-02 08:24:07,424 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=197 lines=11 kind=-
+2027-01-02 08:24:07,425 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:24:07,425 INFO bot.forecaster event=agent post=900005 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=418 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:24:07,427 INFO bot.forecaster event=sample post=900005 k=2 model=gemini-4-hydrogen seconds=171 ok=1 kind=- chars=313 retried=0
+2027-01-02 08:24:07,431 INFO bot.lab event=lab_answer q=sun-spots@2027-01-03 k=0 by=gemini-helium+gemini-4-hydrogen g=18.5:1:125 v=4593,2839;544,625,641,720,865,870,984,1696,1743,1878x2,2411,2856x2,2885,3202,3204x2,3793,3871,4203,4837,5220,5652,6302,6789,7146,7519,7802,8391,9007,9690,10410,11132,11927,12849,13801,14612,15275,15815,16513,17254,17978,18561,18996,19245,19289,19211,19413,19521,19512,19693,19845,20252,20276,19860,19330,18704,18438,18119,17730,17562,17376,17046,16656,16137,15609,15044,14428,13819,13259,12712,12275,11718,11074,10338,9659,9035,8500,7953,7381,6905,6454,6202,5912,5721,5431,5182,4757,4656,4111,4106,3759,3611,3421,3229,3112,3004,2818,2389,1960,1877,1663,1616x2,1494,1405x2,1342,1326,1165,670,646x2,575,512,500,472,406,384x2,367,331,301x2
+2027-01-02 08:24:07,433 INFO bot.lab event=lab_answer q=sun-spots@2027-01-03 k=1 by=gemini-helium g=18.5:1:125 v=5595,3885;622,784x2,816,1106x3,2531x4,2740,2770x2,2829,3230x3,4110,4164,4827,5490,6176,6655,7568,8263,8694,8959,9228,9622,10061,10549,11090,11690,12354,13232,14064,14898,15746,16641,17486,18300,19006,19524,19789,19767,19466,19081,19441,19801,19975,19945,19889,20528,20606,19925,18715,17433,17076,16797,16411,15883,15368,14752,14199,13552,13015,12489,11906,11430,10977,10436,9746,9111,8611,8209,7817,7496,7269,7076,6809,6651,6532,6324,6226,6128,5827,5715,5250,5129,4645,4633,4043x2,3663,3283x2,3066,2695x3,2529,2371x3,2355,2186x4,1864,946x3,805,679x3,545,502x3,447,386x2
+2027-01-02 08:24:07,435 INFO bot.lab event=lab_answer q=sun-spots@2027-01-03 k=2 by=gemini-4-hydrogen g=18.5:1:125 v=3591,1792;465x2,499,623x2,634,862x2,955,1224x2,2083,2941x3,3175,3179x2,3476,3578x2,4184,4264,4650,5036,5314,5598,6079,6377,7160,7953,8831,9730,10574,11501,12466,13537,14325,14805,14989,15541,16208,16950,17598,18203,18722,19113,19340,19384,19242,19050,19441,19801,19975,19945,19794,19945,19975,19801,19441,19050,19242,19384,19340,19113,18722,18203,17598,16950,16208,15541,14989,14805,14325,13537,12466,11501,10574,9730,8831,7953,7160,6377,6079,5598,5314,5036,4650,4264,4184,3578x2,3476,3179x2,3175,2941x3,2083,1224x2,955,862x2,634,623x2,499,465x2,394,345x4,321,266x4,231,216x3 draft=1
+2027-01-02 08:24:07,443 INFO bot.forecaster event=comment_posted post=900005 attempt=1
+2027-01-02 08:24:07,443 INFO bot.forecaster event=answered post=900005 tournament=33232
+2027-01-02 08:24:07,444 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:24:07,444 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:24:07,445 INFO bot.forecaster event=start post=900009 tournament=33232 tier=free samples=2
+2027-01-02 08:24:20,227 INFO bot.forecaster event=research post=900009 planner=llm tavily=0 bodies=0 headlines=30 sources=0 markets=0 anchor=0 grounded=0 gaps=0 failed=4
+2027-01-02 08:25:57,441 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=36 lines=2 kind=-
+2027-01-02 08:25:57,442 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:25:57,443 INFO bot.forecaster event=agent post=900006 model=gemini-helium ok=1 kind=- detail=- seconds=515 steps=0 looked=- ktokens=0 tools=search waited=94 draft=1
+2027-01-02 08:25:57,443 INFO bot.forecaster event=sample post=900006 k=1 model=gemini-helium seconds=515 ok=1 kind=- chars=152 retried=0
+2027-01-02 08:25:57,576 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=36 lines=2 kind=-
+2027-01-02 08:25:57,577 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:25:57,578 INFO bot.forecaster event=agent post=900006 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=515 steps=0 looked=- ktokens=0 tools=search waited=95 draft=1
+2027-01-02 08:25:57,579 INFO bot.forecaster event=sample post=900006 k=2 model=gemini-4-hydrogen seconds=0 ok=1 kind=- chars=152 retried=0
+2027-01-02 08:25:57,579 INFO bot.lab event=lab_answer q=rain-JFK@2027-01-04? k=0 by=gemini-helium+gemini-4-hydrogen g=0.01 v=0.0400
+2027-01-02 08:25:57,580 INFO bot.lab event=lab_answer q=rain-JFK@2027-01-04? k=1 by=gemini-helium g=0.01 v=0.0500 draft=1
+2027-01-02 08:25:57,580 INFO bot.lab event=lab_answer q=rain-JFK@2027-01-04? k=2 by=gemini-4-hydrogen g=0.01 v=0.0300 draft=1
+2027-01-02 08:25:57,587 INFO bot.forecaster event=comment_posted post=900006 attempt=1
+2027-01-02 08:25:57,587 INFO bot.forecaster event=answered post=900006 tournament=33232
+2027-01-02 08:25:57,588 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:25:57,588 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:25:57,589 INFO bot.forecaster event=start post=900010 tournament=33232 tier=free samples=2
+2027-01-02 08:25:58,715 INFO bot.forecaster event=research post=900010 planner=llm tavily=0 bodies=0 headlines=30 sources=0 markets=0 anchor=0 grounded=0 gaps=0 failed=5
+2027-01-02 08:26:02,781 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:26:03,146 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=36 lines=2 kind=-
+2027-01-02 08:26:03,147 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:26:03,148 INFO bot.forecaster event=agent post=900008 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=525 steps=0 looked=- ktokens=0 tools=search waited=99 draft=1
+2027-01-02 08:26:03,149 INFO bot.forecaster event=sample post=900008 k=2 model=gemini-4-hydrogen seconds=144 ok=1 kind=- chars=152 retried=0
+2027-01-02 08:26:03,150 INFO bot.lab event=lab_answer q=rain-ATL@2027-01-03? k=0 by=gemini-helium+gemini-4-hydrogen g=0.01 v=0.0500
+2027-01-02 08:26:03,150 INFO bot.lab event=lab_answer q=rain-ATL@2027-01-03? k=1 by=gemini-helium g=0.01 v=0.0600
+2027-01-02 08:26:03,151 INFO bot.lab event=lab_answer q=rain-ATL@2027-01-03? k=2 by=gemini-4-hydrogen g=0.01 v=0.0400 draft=1
+2027-01-02 08:26:03,158 INFO bot.forecaster event=comment_posted post=900008 attempt=1
+2027-01-02 08:26:03,158 INFO bot.forecaster event=answered post=900008 tournament=33232
+2027-01-02 08:26:03,159 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:26:03,160 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:26:03,161 INFO bot.forecaster event=start post=900011 tournament=33232 tier=free samples=2
+2027-01-02 08:26:04,904 INFO bot.forecaster event=research post=900011 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:26:06,107 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:26:06,108 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:26:06,108 INFO bot.forecaster event=agent post=900007 model=gemini-4-hydrogen ok=0 kind=Timeout detail=NoDraft seconds=531 steps=0 looked=- ktokens=0 tools=search waited=101
+2027-01-02 08:26:06,109 INFO bot.forecaster event=sample post=900007 k=2 model=- seconds=392 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:26:06,111 INFO bot.lab event=lab_answer q=min-PHX@2027-01-05 k=0 by=gemini-helium g=20.5:1:56 v=1020,1020;357x7,358,359,362,368,379,404,453,552,756,1170,10623,11723,30881,59273,87791,116000,134694,134807,116398,97292,69121,49721,30567,20482,10696,1206,773,561,457,405,380,368,362,359,358,357x14
+2027-01-02 08:26:06,119 INFO bot.forecaster event=comment_posted post=900007 attempt=1
+2027-01-02 08:26:06,120 INFO bot.forecaster event=answered post=900007 tournament=33232
+2027-01-02 08:26:06,120 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:26:06,121 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:26:06,122 INFO bot.forecaster event=start post=900012 tournament=33232 tier=free samples=2
+2027-01-02 08:26:06,502 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=53 started=0
+2027-01-02 08:26:06,552 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=53 started=0
+2027-01-02 08:26:07,895 INFO bot.forecaster event=research post=900012 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=4
+2027-01-02 08:26:38,706 INFO bot.forecaster event=agent post=900009 model=gemini-helium ok=1 kind=- detail=- seconds=138 steps=31 looked=10 ktokens=412 tools=search waited=0
+2027-01-02 08:26:38,708 INFO bot.forecaster event=sample post=900009 k=1 model=gemini-helium seconds=138 ok=1 kind=- chars=2091 retried=0
+2027-01-02 08:27:01,133 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=58 started=0
+2027-01-02 08:27:01,188 INFO bot.agents event=agent_retry provider=google kind=RateLimit detail=too_many_requests,model,free_tier,tokens,limit:100000 wait=58 started=0
+2027-01-02 08:28:33,323 INFO bot.forecaster event=agent post=900012 model=gemini-helium ok=1 kind=- detail=- seconds=145 steps=29 looked=9 ktokens=323 tools=search waited=0
+2027-01-02 08:28:33,325 INFO bot.forecaster event=sample post=900012 k=1 model=gemini-helium seconds=145 ok=1 kind=- chars=2982 retried=0
+2027-01-02 08:30:31,181 INFO bot.forecaster event=agent post=900010 model=gemini-helium ok=1 kind=- detail=- seconds=272 steps=24 looked=8 ktokens=180 tools=search waited=0
+2027-01-02 08:30:31,184 INFO bot.forecaster event=sample post=900010 k=1 model=gemini-helium seconds=272 ok=1 kind=- chars=2573 retried=0
+2027-01-02 08:31:23,977 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=133 lines=10 kind=-
+2027-01-02 08:31:23,978 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:31:23,979 INFO bot.forecaster event=agent post=900009 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=423 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:31:23,980 INFO bot.forecaster event=sample post=900009 k=2 model=gemini-4-hydrogen seconds=285 ok=1 kind=- chars=249 retried=0
+2027-01-02 08:31:23,982 INFO bot.lab event=lab_answer q=min-JFK@2027-01-03 k=0 by=gemini-helium+gemini-4-hydrogen g=-4.5:1:68 v=1020,1020;294x15,295,296,298,303,313,332,371,450,610,937,5905,15593,25752,49564,78139,102437,130771,149384,144593,116448,78756,49783,25625,6485,1143,683,475,379,334,313,303,298,296,295,294x19
+2027-01-02 08:31:23,985 INFO bot.lab event=lab_answer q=min-JFK@2027-01-03 k=1 by=gemini-helium g=-4.5:1:68 v=1020,1020;294x14,295,296,298,303,312,331,369,445,597,901,1507,11319,30353,49747,78017,106030,115922,116350,116129,106548,87705,68560,49318,30139,11212,1453,874,584,438,366,329,311,302,298,296,295,294x18
+2027-01-02 08:31:23,986 INFO bot.lab event=lab_answer q=min-JFK@2027-01-03 k=2 by=gemini-4-hydrogen g=-4.5:1:68 v=1020,1020;294x20,295,297,303,320,366,492,832,1757,21110,50248,88952,145191,182638x2,145191,88952,50248,21110,1757,832,492,366,320,303,297,295,294x22 draft=1
+2027-01-02 08:31:23,993 INFO bot.forecaster event=comment_posted post=900009 attempt=1
+2027-01-02 08:31:23,993 INFO bot.forecaster event=answered post=900009 tournament=33232
+2027-01-02 08:31:23,994 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:31:23,994 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:31:23,995 INFO bot.forecaster event=start post=900013 tournament=33232 tier=free samples=2
+2027-01-02 08:31:26,044 INFO bot.forecaster event=research post=900013 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=5
+2027-01-02 08:32:56,505 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=228 lines=11 kind=-
+2027-01-02 08:32:56,506 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:32:56,507 INFO bot.forecaster event=agent post=900010 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=417 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:32:56,509 INFO bot.forecaster event=sample post=900010 k=2 model=gemini-4-hydrogen seconds=145 ok=1 kind=- chars=344 retried=0
+2027-01-02 08:32:56,513 INFO bot.lab event=lab_answer q=river-03086000@2027-01-03 k=0 by=gemini-helium+gemini-4-hydrogen g=-250:500:296 v=0,1020;71x7,73,76x5,81,89x6,112,124x3,141,176,180,258,259,313,387,526,624,813,1156,2063,2875,3122,3313,5682,7404,10147,13786,18525,22928,27644,33123,38933,45052,50129,54765,59242,59593,59004,58776,55709,51505,43478,37502,31970,26760,22159,18695,15423,12814,10554,8078,7284,6548,6023,5418,4665,3998,3535,2994,2522,2052,2034,1462,1461x2,1333,1214,1213x2,1186,1100x4,797,494x2,486,349x3,294,253x3,214,190x3,160,142x6,110x5,105,90x10,86,76x16,75,71x14,120,68x135
+2027-01-02 08:32:56,518 INFO bot.lab event=lab_answer q=river-03086000@2027-01-03 k=1 by=gemini-helium g=-250:500:296 v=0,1020;68x24,69x2,71,73,76,80,87,96,111,133,166,215,289,398,561,4313,6365,9363,13317,19110,25852,33524,42102,50669,59187,65852,71512,77008,75263,72450,67714,61079,52581,44026,35455,27785,21041,15242,11276,7382,5318,3311,477,342,251,190,149,122,104,91,83,78,74,72,70,69,68x216
+2027-01-02 08:32:56,522 INFO bot.lab event=lab_answer q=river-03086000@2027-01-03 k=2 by=gemini-4-hydrogen g=-250:500:296 v=0,1020;74x7,78,84x5,95,111x6,157,181x3,213,283,289,443x2,545,688,955,1137,1494,2145,3911,5462,5845,6065,7051,8443,10931,14256,17940,20004,21764,24144,27196,30917,34407,38018,41476,43923,45557,49838,50339,50428,42929,39548,36154,32478,29076,26113,23463,20311,17797,15679,14227,12845,11857,10686,9209,7892,6979,5904,4967,4030,3995,2853x3,2599,2359x3,2304,2132x4,1526,920x2,904,630x3,521,439x3,361,312x3,253,216x6,153x5,143,112x10,105,85x16,83,74x14,172,68x135 draft=1
+2027-01-02 08:32:56,529 INFO bot.forecaster event=comment_posted post=900010 attempt=1
+2027-01-02 08:32:56,530 INFO bot.forecaster event=answered post=900010 tournament=33232
+2027-01-02 08:32:56,530 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:32:56,531 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:32:56,532 INFO bot.forecaster event=start post=900014 tournament=33232 tier=free samples=2
+2027-01-02 08:33:04,202 INFO bot.forecaster event=research post=900014 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:33:11,441 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=239 lines=11 kind=-
+2027-01-02 08:33:11,442 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:33:11,443 INFO bot.forecaster event=agent post=900012 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=423 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:33:11,445 INFO bot.forecaster event=sample post=900012 k=2 model=gemini-4-hydrogen seconds=278 ok=1 kind=- chars=355 retried=0
+2027-01-02 08:33:11,453 INFO bot.lab event=lab_answer q=debt@2027-01-04 k=0 by=gemini-helium+gemini-4-hydrogen g=40.6815:0.001:499 v=1105,1114;42x8,44x34,51x22,61x11,69,77x12,84,151,104x6,112,135x7,152,183x4,184,187,215,259x6,431,603x8,636,650x4,655,661x2,709,740x6,803,878x4,890,976,1059x4,1131,1195,1214x2,1238,1351x3,1388,1483,1496,1519,1605,1633x2,1671,1755x2,1780,1817x2,1898,1958x2,2003,2049,2148,2224,2241,2265,2595,2839,2937,2968,3038,3122,3214,3387,3460,3617,3717,3818,4065,4128,4241,4333,4464,4814,4922,5012,5300,5616,5724,6000,6201,6346,6693,6782,7159,7259,7531,7665,7781,7992,8093,8261,8547,8903,9200,9468,9686,9835,9900,9915,9941,10021,10173,10346,10488,10598,10679,10731,10745,10733,10699,10713,10795,10902,10982,11036,11113,11349,11603,11685,11633,11435,11077,10687,10370,10091,9863,9703,9584,9483,9410,9433,9504,9574,9648,9616,9547,9419,9185,8971,8682,8439,8128,7830,7578,7259,7044,6750,6525,6319,6068,5909,5687,5500,5378,5229,5045,4945,4833,4672,4625,4561,4403,4348,4050,3943,3640x2,3189,3136,3074,2651,2501x2,2335,2185,2040,2001x2,1876,1846,1726,1607x2,1585,1526x3,1466,1360,1283,878x4,816,769x2,695,690,623,618x4,587,571x3,539,518,494x8,481,470,351,232x5,219,216x2,200,162x8,161,126,124,116x8,105,92x10,78,74x2,72,70x13,68,58x5,107,56x9,50,48x28,46,43x45,41x3
+2027-01-02 08:33:11,458 INFO bot.lab event=lab_answer q=debt@2027-01-04 k=1 by=gemini-helium g=40.6815:0.001:499 v=1020,1020;40x89,140,45x19,47,53x22,63,73x14,99,104x6,112,151x8,176,223x4,225,318x5,424,461x3,482,679x4,1167,1655x5,1725,1813x5,2086,2108x3,2222,2685x3,3065,3446x2,3802,4012,4116,4639,4664,5286,5389,5877,6123,6370,6841,7127,7462,7869,8321,8685,9031,9329,9548,9663,9743,9906,10137,10370,10605,10841,11075,11316,11558,11775,11980,12173,12366,12530,12662,12771,12864,13041,13570,14173,14470,14519,14293,13764,13177,12738,12397,12192,12067,12009,12023,12114,12308,12635,12999,13253,13409,13473,13418,13263,12981,12662,12289,11835,11379,10936,10495,10065,9648,9246,8868,8519,8201,7831,7545,7301,7085,6775,6575,6425,6151,6058,5965,5683,5572,5032,4932,4324x2,3734,3637,3512,2745x3,2414,2114x4,1863,1804x4,1761,1642x5,1488,679x4,555,462x4,328,318x4,256,224x4,200,151x8,127,104x7,78,74x13,69,53x22,49,45x19,141,40x87
+2027-01-02 08:33:11,464 INFO bot.lab event=lab_answer q=debt@2027-01-04 k=2 by=gemini-4-hydrogen g=40.6815:0.001:499 v=1190,1208;43x7,44,49x34,62x21,63,83x11,99,114x12,127,162x7,180,225x7,260,321x6,378,466x6,809,1152x8,1220,1248x7,1345,1407x6,1533,1682x5,1848,2015x4,2159,2277x3,2325,2550x3,2625,2815x3,2988,3043x2,3118,3193x2,3241,3315x2,3373,3455x2,3544,3617x2,3769,3804,3852,4023x2,4219,4281,4421,4589,4703,4962,5107,5420,5622,5823,6043,6149,6374,6558,6706,6943,7159,7340,7534,7785,8002,8197,8390,8576,8748,8900,9033,9128,9185,9207,9193,9143,9059,9060,9224,9485,9715,9904,10042,10121,10136,10087,9976,9906,9976,10087,10136,10121,10042,9904,9715,9485,9224,9060,9059,9143,9193,9207,9185,9128,9033,8900,8748,8576,8390,8197,8002,7785,7534,7340,7159,6943,6706,6558,6374,6149,6043,5823,5622,5420,5107,4962,4703,4589,4421,4281,4219,4023x2,3852,3804,3769,3617x2,3544,3455x2,3373,3315x2,3241,3193x2,3158,3123x2,3068,2955x3,2644,2635x2,2557,2256x4,1965,1888x4,1649,1410x6,1290,1077x9,929,918x10,853,836x11,598,359x8,325,251x8,249,179x10,157,132x10,103,96x16,92,72x15,60,57x28,51,47x44,46,43x3 draft=1
+2027-01-02 08:33:11,473 INFO bot.forecaster event=comment_posted post=900012 attempt=1
+2027-01-02 08:33:11,474 INFO bot.forecaster event=answered post=900012 tournament=33232
+2027-01-02 08:33:11,474 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:33:11,475 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:33:11,476 INFO bot.forecaster event=start post=900015 tournament=33232 tier=free samples=2
+2027-01-02 08:33:15,372 INFO bot.forecaster event=research post=900015 planner=llm tavily=0 bodies=0 headlines=30 sources=0 markets=0 anchor=0 grounded=0 gaps=0 failed=4
+2027-01-02 08:33:57,516 INFO bot.forecaster event=agent post=900013 model=gemini-helium ok=1 kind=- detail=- seconds=151 steps=15 looked=4 ktokens=109 tools=search waited=0
+2027-01-02 08:33:57,517 INFO bot.forecaster event=sample post=900013 k=1 model=gemini-helium seconds=151 ok=1 kind=- chars=1667 retried=0
+2027-01-02 08:35:02,058 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:35:02,526 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=217 lines=11 kind=-
+2027-01-02 08:35:02,527 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:35:02,528 INFO bot.forecaster event=agent post=900011 model=gemini-helium ok=1 kind=- detail=- seconds=537 steps=0 looked=- ktokens=0 tools=search waited=111 draft=1
+2027-01-02 08:35:02,529 INFO bot.forecaster event=sample post=900011 k=1 model=gemini-helium seconds=537 ok=1 kind=- chars=333 retried=0
+2027-01-02 08:35:05,540 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:35:05,541 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:35:05,541 INFO bot.forecaster event=agent post=900011 model=gemini-4-hydrogen ok=0 kind=Timeout detail=NoDraft seconds=540 steps=0 looked=- ktokens=0 tools=search waited=111
+2027-01-02 08:35:05,542 INFO bot.forecaster event=sample post=900011 k=2 model=- seconds=3 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:35:05,549 INFO bot.lab event=lab_answer q=britain-gas@2027-01-05 k=0 by=gemini-helium g=-0.1:0.2:303 v=0,16104;153x2,177x11,203,235x10,240,322x9,325,453x9,489,808x13,875,883x11,1013,1026x9,1236,1319x7,1695,1737x4,1751,2066x4,2115,2394x4,2634,2648x2,2663,2747x3,2762,2777x3,2865,2877x2,2921,2986x2,2993,3108x3,3221,3243x2,3357,3394x2,3531,3563,3566,3755x2,3834,3974x2,4188,4225,4338,4451,4497,4624,4645,4799,4807,4973,4983,5146,5168,5315,5358,5479,5550,5636,5738,5782,5915,5955,6038,6108,6147,6228,6258,6293,6333,6344,6359,6358,6352,6333,6302,6281,6219,6236,6253,6380,6435,6510,6591,6631,6678,6718,6731,6742,6733,6715,6696,6633,6613,6593x14,6618,6644,6735,6777,6819,6875,6906,6928,6951,6960x2,6957,6934,6911,6887,6835,6788,6745,6675,6603,6550,6461,6377,6321,6204,6130,6063,5932,5882,5763,5743,5722,5736,5738,5680,5639,5543,5440,5342,5178,5092,4889,4807,4610,4502,4366,4191,4171,3884x2,3746,3608x2,3360,3271x2,2997,2869x2,2793,2467x3,2426,2101x4,1953,1608x6,1266,1248x7,1130,1071x9,986,979x4 draft=1
+2027-01-02 08:35:05,557 INFO bot.forecaster event=comment_posted post=900011 attempt=1
+2027-01-02 08:35:05,557 INFO bot.forecaster event=answered post=900011 tournament=33232
+2027-01-02 08:35:05,558 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:35:05,558 WARNING forecasting_tools.helpers.metaculus_client [forecasting_tools.helpers.metaculus_client] ids=[] types=[]
+2027-01-02 08:35:05,559 INFO bot.forecaster event=start post=900016 tournament=33232 tier=free samples=2
+2027-01-02 08:35:10,607 INFO bot.forecaster event=research post=900016 planner=llm tavily=0 bodies=0 headlines=30 sources=1 markets=0 anchor=0 grounded=0 gaps=0 failed=3
+2027-01-02 08:37:47,703 INFO bot.forecaster event=agent post=900015 model=gemini-helium ok=1 kind=- detail=- seconds=272 steps=27 looked=9 ktokens=281 tools=search waited=0
+2027-01-02 08:37:47,706 INFO bot.forecaster event=sample post=900015 k=1 model=gemini-helium seconds=272 ok=1 kind=- chars=2236 retried=0
+2027-01-02 08:37:53,720 INFO bot.forecaster event=agent post=900016 model=gemini-helium ok=1 kind=- detail=- seconds=163 steps=18 looked=6 ktokens=170 tools=search waited=0
+2027-01-02 08:37:53,722 INFO bot.forecaster event=sample post=900016 k=1 model=gemini-helium seconds=163 ok=1 kind=- chars=2232 retried=0
+2027-01-02 08:37:58,822 INFO bot.forecaster event=agent post=900013 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=392 steps=9 looked=2 ktokens=48 tools=search waited=0
+2027-01-02 08:37:58,823 INFO bot.forecaster event=sample post=900013 k=2 model=gemini-4-hydrogen seconds=241 ok=1 kind=- chars=1400 retried=0
+2027-01-02 08:37:58,825 INFO bot.lab event=lab_answer q=effr@2027-01-04 k=0 by=gemini-helium+gemini-4-hydrogen g=4.005:0.01:52 v=1020,1020;385x4,388,394,410,454,573,896,1773,15269,76660,768846,91704,19129,5583,943,590,460,412,395,388,385x29
+2027-01-02 08:37:58,826 INFO bot.lab event=lab_answer q=effr@2027-01-04 k=1 by=gemini-helium g=4.005:0.01:52 v=1020,1020;385x4,388,393,408,448,556,850,1651,9816,81330,768846,93563,16038,7828,920,581,457,411,394,388,385x29
+2027-01-02 08:37:58,827 INFO bot.lab event=lab_answer q=effr@2027-01-04 k=2 by=gemini-4-hydrogen g=4.005:0.01:52 v=1020,1020;385x4,388,395,414,463,599,967,1969,23963,69214,768846,88741,24056,2003,980,604,465,414,396,389,385x29
+2027-01-02 08:37:58,835 INFO bot.forecaster event=comment_posted post=900013 attempt=1
+2027-01-02 08:37:58,836 INFO bot.forecaster event=answered post=900013 tournament=33232
+2027-01-02 08:38:39,274 INFO bot.forecaster event=agent post=900014 model=gemini-helium ok=1 kind=- detail=- seconds=335 steps=6 looked=2 ktokens=50 tools=search waited=0
+2027-01-02 08:38:39,276 INFO bot.forecaster event=sample post=900014 k=1 model=gemini-helium seconds=335 ok=1 kind=- chars=1950 retried=0
+2027-01-02 08:40:06,099 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:40:09,500 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:40:09,500 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:40:09,501 INFO bot.forecaster event=agent post=900014 model=gemini-4-hydrogen ok=0 kind=Timeout detail=NoDraft seconds=425 steps=0 looked=- ktokens=0 tools=search waited=0
+2027-01-02 08:40:09,502 INFO bot.forecaster event=sample post=900014 k=2 model=- seconds=90 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:40:09,503 INFO bot.lab event=lab_answer q=exploited@2027-01-03 k=0 by=gemini-helium g=-0.5:1:39 v=0,1020;513x7,515,518,528,554,624,815,1334,2744,10333,814920,68845,36770,20945,11678,7538,4522,4426,571,534,520,515,514,513x10
+2027-01-02 08:40:09,511 INFO bot.forecaster event=comment_posted post=900014 attempt=1
+2027-01-02 08:40:09,512 INFO bot.forecaster event=answered post=900014 tournament=33232
+2027-01-02 08:40:17,701 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:40:21,101 INFO bot.agents event=agent_draft provider=google when=stopped place=workspace/answer.txt ok=0 chars=0 lines=0 kind=ModelId detail=not_found status=404
+2027-01-02 08:40:21,101 INFO bot.agents event=agent_finish provider=google after=Timeout ok=0 detail=NoDraft
+2027-01-02 08:40:21,102 INFO bot.forecaster event=agent post=900015 model=gemini-4-hydrogen ok=0 kind=Timeout detail=NoDraft seconds=425 steps=0 looked=- ktokens=0 tools=search waited=0
+2027-01-02 08:40:21,103 INFO bot.forecaster event=sample post=900015 k=2 model=- seconds=153 ok=0 kind=AgentLost chars=0 retried=0
+2027-01-02 08:40:21,113 INFO bot.lab event=lab_answer q=wiki-Taylor_Swift@2027-01-03 k=0 by=gemini-helium g=-50:100:513 v=0,12355;44x9,46,50x26,67,68x16,94,95x7,97,136x10,187,199x5,250,282x5,343,408x4,425,598x5,1222,1419x6,1512,1558x5,1617,1825x5,2228,2369x3,2764,3100x2,3279,3625x2,3996,4232,4417,4903,5084,5589,5904,6218,6783,7134,7560,8074,8590,8979,9279,9436,9419,9228,9068,9105,9285,9458,9620,9768,9901,10014,10106,10174,10217,10233,10223,10187,10125,10039,9931,9804,9660,9501,9376,9317,9282,9227,9154,9064,8960,8837,8693,8551,8403,8291,8216,8163,8076,7962,7845,7719,7587,7401,7232,7087,6943,6706,6643,6588,6596,6585,6575,6527,6488,6451,6353,6298,6227,6107,6048,5925,5827,5752,5595,5553,5376,5328,5180,5112,4981,4910,4782,4724,4585,4557,4390x2,4221,4200,4101,4016,4002,3837x2,3755,3674x2,3522,3485x2,3265,3257x2,3028,3009x2,2849,2755x2,2749,2507x3,2494,2273x4,2127,2057x4,1895,1861x4,1781,1684x5,1573,1462x6,1291,1186x7,1166,946x10,891,756x13,664,611x16,490,369x29,264,246x46,221,203x59,186x56
+2027-01-02 08:40:21,120 INFO bot.forecaster event=comment_posted post=900015 attempt=1
+2027-01-02 08:40:21,121 INFO bot.forecaster event=answered post=900015 tournament=33232
+2027-01-02 08:42:13,379 INFO bot.agents event=agent_draft provider=google when=at_work place=workspace/answer.txt ok=1 chars=121 lines=9 kind=-
+2027-01-02 08:42:13,380 INFO bot.agents event=agent_finish provider=google after=Timeout ok=1 detail=draft
+2027-01-02 08:42:13,381 INFO bot.forecaster event=agent post=900016 model=gemini-4-hydrogen ok=1 kind=- detail=- seconds=422 steps=0 looked=- ktokens=0 tools=search waited=0 draft=1
+2027-01-02 08:42:13,382 INFO bot.forecaster event=sample post=900016 k=2 model=gemini-4-hydrogen seconds=259 ok=1 kind=- chars=237 retried=0
+2027-01-02 08:42:13,385 INFO bot.lab event=lab_answer q=max-LAX@2027-01-05 k=0 by=gemini-helium+gemini-4-hydrogen g=20.5:1:88 v=1020,1020;227x28,228x2,229,231,235,243,259,293,362,504,2518,5157,10277,18526,39741,67783,104633,150927,179908,157353,109331,67059,39723,15312,7897,4115,644,427,324,274,250,238,232,229,228x2,227x24
+2027-01-02 08:42:13,386 INFO bot.lab event=lab_answer q=max-LAX@2027-01-05 k=1 by=gemini-helium g=20.5:1:88 v=1020,1020;227x28,228x2,230,234,242,258,290,356,487,754,4736,9888,19788,35359,58285,84839,110288,128111,131028,122475,100858,73519,48733,28554,14890,7754,969,594,408,316,271,248,237,232,229,228x2,227x23
+2027-01-02 08:42:13,388 INFO bot.lab event=lab_answer q=max-LAX@2027-01-05 k=2 by=gemini-4-hydrogen g=20.5:1:88 v=1020,1020;227x34,228,230,236,253,300,426,767,1694,21198,50726,98978,173743,228789,192230,117803,60599,30712,2070,905,476,319,260,239,231,228,227x29 draft=1
+2027-01-02 08:42:13,397 INFO bot.forecaster event=comment_posted post=900016 attempt=1
+2027-01-02 08:42:13,397 INFO bot.forecaster event=answered post=900016 tournament=33232
+2027-01-02 08:42:13,398 INFO bot.lab event=lab_done answered=15 left=8 minutes=37
+2027-01-02 08:42:13,398 INFO bot.lab event=lab_end exit=0 answered=15 errors=LlmTimeout:8,Sample_Timeout:8,Timeout:1 alerts=- notes=AgentGoogleFailed:8,AgentPlan:16,DiscreteValues:9,Markets_none:14,Markets_used:2,Planner_llm:16,ResearchSourceFailed:55,Route_agent_antigravity:24,TailWidened:6
