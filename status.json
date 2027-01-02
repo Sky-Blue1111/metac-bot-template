@@ -1,0 +1,238 @@
+{
+ "alerts_24h": {},
+ "anthropic": {
+  "calls_total": 116,
+  "spent_total_usd": 23.5333
+ },
+ "bot_version": "1.19.8",
+ "credit": {
+  "source": "none"
+ },
+ "free_tier": {
+  "day": "2027-01-02",
+  "pressure": 0
+ },
+ "minibench_round": {
+  "answered": [
+   47342,
+   47343,
+   47344,
+   47345,
+   47346,
+   47347,
+   47348,
+   47349,
+   47350,
+   47351,
+   47352,
+   47353,
+   47354,
+   47355,
+   47356,
+   47357,
+   47358,
+   47359,
+   47360,
+   47361,
+   47362,
+   47363,
+   47364,
+   47365,
+   47366,
+   47367,
+   47368,
+   47369,
+   47370,
+   47371,
+   47372,
+   47373,
+   47374,
+   47375,
+   47376,
+   47377,
+   47378,
+   47379,
+   47380,
+   47381,
+   47382,
+   47383,
+   47384,
+   47385,
+   47386,
+   47387,
+   47388,
+   47389,
+   47390,
+   47391,
+   47392,
+   47393,
+   47394,
+   47395,
+   47396,
+   47397,
+   47398,
+   47399,
+   47400,
+   47401
+  ],
+  "deferred": [],
+  "skipped": [
+   47348,
+   47364
+  ],
+  "start": "2026-12-28T00:00:00Z"
+ },
+ "retry": {
+  "100000046709": {
+   "fails": 9,
+   "last": "2026-11-09T03:04:31Z",
+   "reason": "ValueError"
+  },
+  "45895": {
+   "fails": 10,
+   "last": "2026-10-05T04:12:01Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45896": {
+   "fails": 6,
+   "last": "2026-10-05T04:22:07Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45897": {
+   "fails": 9,
+   "last": "2026-10-05T05:22:00Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45898": {
+   "fails": 3,
+   "last": "2026-10-05T05:32:06Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45899": {
+   "fails": 1,
+   "last": "2026-10-05T05:42:01Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45900": {
+   "fails": 2,
+   "last": "2026-10-05T06:02:16Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45901": {
+   "fails": 3,
+   "last": "2026-10-05T06:32:36Z",
+   "reason": "TooFewValidSamples"
+  },
+  "45902": {
+   "fails": 2,
+   "last": "2026-10-05T06:52:02Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45903": {
+   "fails": 2,
+   "last": "2026-10-05T07:16:24Z",
+   "reason": "LlmRouteExhausted_Unavailable"
+  },
+  "45905": {
+   "fails": 8,
+   "last": "2026-10-05T08:32:06Z",
+   "reason": "LlmRouteExhausted_Unavailable"
+  },
+  "45909": {
+   "fails": 8,
+   "last": "2026-10-05T09:02:11Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45910": {
+   "fails": 6,
+   "last": "2026-10-05T09:52:05Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45911": {
+   "fails": 4,
+   "last": "2026-10-05T10:34:20Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45912": {
+   "fails": 1,
+   "last": "2026-10-05T08:10:28Z",
+   "reason": "TooFewValidSamples"
+  },
+  "45913": {
+   "fails": 2,
+   "last": "2026-10-05T10:52:00Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  },
+  "45914": {
+   "fails": 8,
+   "last": "2026-10-05T12:22:20Z",
+   "reason": "LlmRouteExhausted_Unavailable"
+  },
+  "45915": {
+   "fails": 7,
+   "last": "2026-10-05T13:02:50Z",
+   "reason": "LlmRouteExhausted_RateLimit"
+  }
+ },
+ "run": {
+  "alerts": {},
+  "already_forecasted": 0,
+  "answered": 0,
+  "deferred": 0,
+  "deferred_by_reason": {},
+  "duration_seconds": 1.1,
+  "eligible": 0,
+  "errors_by_type": {},
+  "exit_code": 0,
+  "finished_at": "2027-01-02T12:03:52Z",
+  "kind": "precheck",
+  "mode": "tournament",
+  "notes": {},
+  "seen": 0,
+  "skipped": 0,
+  "skips_by_reason": {},
+  "started_at": "2027-01-02T12:03:51Z",
+  "tier": "none",
+  "unknown_state": 0
+ },
+ "schema": 1,
+ "today": {
+  "answered": {},
+  "day": "2027-01-02",
+  "deferred": {},
+  "skipped": {}
+ },
+ "totals": {
+  "answered": 740,
+  "last_answer_at": "2026-12-30T09:09:03Z",
+  "last_success_at": "2026-12-30T09:09:03Z",
+  "runs": 628,
+  "skipped": 904
+ },
+ "tournaments": {
+  "33121": {
+   "answered": 0,
+   "eligible": 0,
+   "end_date": "2027-01-06T00:00:00Z",
+   "end_state": "ok",
+   "seen": 0,
+   "skipped": 0
+  },
+  "minibench": {
+   "answered": 0,
+   "eligible": 0,
+   "end_date": "2026-12-29T20:20:53Z",
+   "end_state": "ended",
+   "seen": 0,
+   "skipped": 0
+  }
+ },
+ "updated_at": "2027-01-02T12:03:52Z",
+ "vertex": {
+  "calls_today": 0,
+  "day": "2027-01-02",
+  "grounded_today": 0,
+  "spent_today_usd": 0.0,
+  "spent_total_usd": 249.0361
+ }
+}
